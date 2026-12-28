@@ -12,13 +12,16 @@ from validate_strings import string_offsets, validate_strings
 
 ORIGINAL_SHA256 = '42e1208b0b2f19d2277b0fa22b410ab8ac7a4993719fdeb9f058ab7e5f476263'
 
+STRING_START = 0x8ca000
+STRING_END = 0xb4fa00
 
-def translate(original, entries):
+
+def translate(original, entries, *, current=None):
     if hashlib.sha256(original).hexdigest() != ORIGINAL_SHA256:
         raise ValueError('Unsupported soundvoltex.dll. Expected the original 2026102700 DLL.')
 
     # only replace complete, unique, aligned strings in this build's read-only data.
-    data = original[0x8ca000:0xb4fa00]
+    data = original[STRING_START:STRING_END]
     changes = []
     for location, encoding, source, english in entries:
         nul = '\0'.encode(encoding)
@@ -26,16 +29,22 @@ def translate(original, entries):
         index = data.find(key)
         if index < 0 or index % len(nul) or data.find(key, index + 1) >= 0:
             raise ValueError(f'{location}: missing, unaligned or ambiguous DLL string')
-        start = 0x8ca000 + index + len(nul)
+        start = STRING_START + index + len(nul)
         changes.append((start, start + len(source), english))
 
     result = bytearray(original)
+    # only the original string slots may differ, never their terminators or surrounding data.
+    restored = bytearray(current) if current is not None else None
     previous_end = 0
     for start, end, english in sorted(changes):
         if start < previous_end or len(english) > end - start:
             raise ValueError(f'Overlapping or oversized string at {start:#x}')
+        if restored is not None:
+            restored[start:end] = original[start:end]
         result[start:end] = english.ljust(end - start, b'\0')
         previous_end = end
+    if current is not None and (len(current) != len(original) or restored != original):
+        raise ValueError(compatibility_report(current, entries))
     return bytes(result)
 
 
@@ -68,28 +77,35 @@ def prepare_dll(dll, entries):
             raise ValueError(f'Refusing redirected path: {path}')
 
     current = dll.read_bytes()
-    if hashlib.sha256(current).hexdigest() != ORIGINAL_SHA256:
-        if backup.exists():
-            original = backup.read_bytes()
-            if hashlib.sha256(original).hexdigest() == ORIGINAL_SHA256:
-                if current == translate(original, entries):
-                    return None
-                raise ValueError(compatibility_report(current, entries) +
-                                 '\nIf updating a previous translation, close the game and restore '
-                                 f'{dll.name} from the verified backup at {backup} before retrying.')
-        raise ValueError(compatibility_report(current, entries))
-    if backup.exists() and backup.read_bytes() != current:
-        raise ValueError(f'Existing backup does not match the original DLL: {backup}')
-    return current, translate(current, entries)
+    digest = hashlib.sha256(current).hexdigest()
+    if digest == ORIGINAL_SHA256:
+        if backup.exists() and backup.read_bytes() != current:
+            raise ValueError(f'Existing backup does not match the original DLL: {backup}')
+        return current, current, translate(current, entries)
+
+    if not backup.exists():
+        raise ValueError(compatibility_report(current, entries) +
+                         f'\nCannot update without the original DLL backup: {backup}')
+    original = backup.read_bytes()
+    if hashlib.sha256(original).hexdigest() != ORIGINAL_SHA256:
+        raise ValueError(f'Invalid original DLL backup: {backup}')
+
+    translated = translate(original, entries, current=current)
+    if current == translated:
+        return None
+    print('Only translation strings differ from the verified original backup.')
+    return current, original, translated
 
 
 def install_dll(dll, prepared, count, confirm):
     if prepared is None:
         return 'DLL already translated. Original backup verified.'
-    original, translated = prepared
+    current, original, translated = prepared
     backup = dll.with_name(dll.name + '.bak')
 
-    prompt = (f'Replace {dll} with the English translation ({count} strings)?\n\n'
+    updating = current != original
+    action = 'Update the existing translation in' if updating else 'Install the English translation in'
+    prompt = (f'{action} {dll} ({count} strings)?\n\n'
               f'The original will be preserved at {backup}.\n'
               'The translated DLL will no longer have a valid digital signature.\n'
               'Close the game before continuing.')
@@ -99,14 +115,14 @@ def install_dll(dll, prepared, count, confirm):
     # publish only complete files, and never replace an existing backup.
     with TemporaryDirectory(dir=dll.parent) as tmp:
         staged = Path(tmp) / dll.name
-        if not backup.exists():
+        if not updating and not backup.exists():
             staged.write_bytes(original)
             os.link(staged, backup)
             staged.unlink()
         if backup.read_bytes() != original:
             raise OSError(f'Backup verification failed: {backup}')
         staged.write_bytes(translated)
-        if staged.read_bytes() != translated or dll.read_bytes() != original:
+        if staged.read_bytes() != translated or dll.read_bytes() != current:
             raise OSError('Staged file verification failed or the active DLL changed.')
         staged.replace(dll)
     if dll.read_bytes() != translated:
