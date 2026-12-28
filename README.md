@@ -6,6 +6,8 @@ Supported version: `2026122101`
 
 ## Installation
 
+Set the game to U or A region first.
+
 Close the game and run `nabla_en.exe`. Select the game's `contents` directory
 (the one containing `data` and `modules`).
 
