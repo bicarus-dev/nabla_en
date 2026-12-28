@@ -1,0 +1,13 @@
+filename,japanese,english,source_sha256
+box_gene_credit.png,所持アイテム,Items Held,e274d8b919cb9850cf3b8d14799939cfa2a058c8e3473dbca51dd9d1a0c5b989
+box_gene_paseli.png,所持アイテム,Items Held,469e749c2eecbc5d7a239c92739c0ddd4db1f7340e7464bd32971cf010a7d407
+box_gene_pc.png,所持アイテム,Items Held,7ccc7954dec15d1ad5fdf5c2681eef77102555bd30f00b392dcd014e2ab71faa
+tex_no_credit.png,クレジットが不足しています,Not enough credits,39d97dfcc7d056c4fa840705d358b9299b92fb4f083b0de70efb9b69656f4152
+tex_no_pc.png,pcが不足しています,Not enough PC,3a1f2eeab52dee1d0a13d52a51915ec3d6540b6ca82002919b3c83d843130306
+text_app_info.png,・各アイテムの出現確率は同一です。|・排出ラインナップの中からランダムに抽選されます。|・既に所持しているアイテムが出現する場合があります。,- All items have the same drop rate.|- Items are drawn at random from the lineup.|- You may receive items you already own.,e4f5423054cf8055802c95910b449b867f48d2114f0f82266541b8b952fa13b3
+text_app_message.png,アピールパーツ ジェネレーターでは、|アピールベースやアピールステッカーなどアピールボード|を彩るカスタマイズアイテムをGETできるぞ…,Use the Appeal Parts Generator to get|Appeal Bases and Stickers to customize|your Appeal Board...,85e2cbe795b13aa58f87bad92e50cf6dcaf8ae8aecc591470a259eed987b3064
+text_box_geneticket.png,ヴァルジェネチケット|所持数：|枚|まで有効,Valkyrie Generator Ticket|Owned:|Valid until,1bae776fa52fe7084692ffff15a891618784aa3f44b27d48fece3385117da839
+text_box_pc.png,所持数：,Owned:,e894b42886047bfd53ae5d20245b7f1ba2bf9ba82e183ee86908ef33669c220c
+text_gene_info.png,・各アイテムの出現確率は同一です|・未出現アイテムの中から、ランダムに抽選されます|・一度出現したアイテムと同じアイテムが再度出現することはありません,- All items have the same drop rate.|- Items are drawn at random from those you have yet to receive.|- You will never receive the same item twice.,4b1c704f666513426fe376fa71a9a180b3407c5565c0ad526c39c5d511fa01f2
+text_gene_message.png,ヴァルキリージェネレーターでは、|ネメシスクルーやアピールスタンプなどゲーム内の|様々なカスタマイズアイテムがGETできるぞ…,Use the Valkyrie Generator to get|NEMSYS Crew members and Appeal Stamps|to customize your game...,3c5733f30222d3057d29457a1bba0bf802b41f6ce702e83c072ed2e02f080a06
+text_get_item.png,アイテムをGETしました,Item obtained!,197f0ccb66d3f174384993bec4aaa51603e3ec379317ec97175a056065b46303

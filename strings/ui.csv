@@ -1,0 +1,526 @@
+﻿japanese,english,encoding
+[ds:2][dsc:44333333][f:12][sz:22][c:E0E0E0][center:0][sz:26]※ご注意※[/sz][br:30]画面の下部に残高が表示されている間は[br:12]PASELIを使用できますので[br:12][c:e88041]ゲーム機を離れる前に、必ずゲームを終了して[br:12]e-amusement passをお持ち帰りください。[/c][br:12][br:12][f:12][sz:22][c:E0E0E0]スタートボタンを押してください。,"[ds:2][dsc:44333333][f:12][sz:22][c:E0E0E0][center:0][sz:26]Caution[/sz][br:30]You can use PASELI while your balance[br:12]is shown at the bottom of the screen.[br:12][c:e88041]Before leaving, end your game[br:12]and take your e-amusement pass.[/c][br:12][br:12][f:12][sz:22][c:E0E0E0]Press START.",cp932
+"[ds:2][dsc:44333333][f:12][sz:22][c:E0E0E0][center:0]PASELIを使用しました。[br:12][br:12][br:12][br:12][f:12][sz:22][c:E0E0E0][ol:0]　　使用 [c:00DD33,009400][f:13][sx:140][sz:48]  %6d[/f][sz:28][sx:120] %s[sx:100][br:15][f:12][sz:22][c:E0E0E0][ol:0]　　残高 [c:00DD33,009400][f:13][sx:140][sz:48]  %6d[/f][sz:28][sx:120] %s[sx:100][br:32]","[ds:2][dsc:44333333][f:12][sz:22][c:E0E0E0][center:0]Paid with PASELI.[br:12][br:12][br:12][br:12][f:12][sz:22][c:E0E0E0][ol:0]　　Paid [c:00DD33,009400][f:13][sx:140][sz:48]  %6d[/f][sz:28][sx:120] %s[sx:100][br:15][f:12][sz:22][c:E0E0E0][ol:0]　　Balance [c:00DD33,009400][f:13][sx:140][sz:48]  %6d[/f][sz:28][sx:120] %s[sx:100][br:32]",cp932
+コナステ,Konaste,cp932
+あ行,A-O,cp932
+か行,KaKo,cp932
+さ行,SaSo,cp932
+未INPUT楽曲,Locked,cp932
+初めての方へオススメ,Beginner Picks,cp932
+カスタマイズアイテムをゲットできます,Get custom items,utf-16le
+[f:12][c:ffffff][sz:22]サブモニターで回答受付中！,[f:12][c:ffffff][sz:22]Answer on touch screen!,cp932
+%d 位,#%d,cp932
+"[sz:40][ol:5][olc:000][c:ff9167,ff7949,ffb48c,ef3028]スコアアタックのスコアを更新しまシタ！[/c][/olc][/ol][/sz][br:260] ","[sz:40][ol:5][olc:000][c:ff9167,ff7949,ffb48c,ef3028]New Score Attack record![/c][/olc][/ol][/sz][br:260] ",cp932
+ [sz:32][ol:5][olc:000][br:71][c:ffffff]現在のスコア[br:16]現在の順位　[posx:450]　, [sz:32][ol:5][olc:000][br:71][c:ffffff]Score[br:16]Rank[posx:450]　,cp932
+[sz:14][ol:3][olc:000][center:]%s平均[sz:18][br:3]%s,[sz:14][ol:3][olc:000][center:]%s Avg[sz:18][br:3]%s,cp932
+%d:%02d/%d個,%d:%02d/%d,cp932
+中央値,Median,cp932
+平均,Avg.,cp932
+ズレ(95%),95% Diff,cp932
+ズレ(90%),90% Diff,cp932
+最大ズレ(LATE),Max LATE,cp932
+最大ズレ(EARLY),Max EARLY,cp932
+最大ズレ(平均),Avg Max Offset,cp932
+テンキーでルームIDを指定すると、同じルームIDを入力した人同士でマッチングできます。,Enter a room ID on the keypad to match with players who enter the same ID.,cp932
+ローカルマッチングに失敗。マッチングをリトライします。,Local matching failed. Retrying...,cp932
+※このままSTARTボタンを押すと通常のオンラインマッチに移行します,Press START now to switch to regular online matching.,cp932
+ルームIDを設定しました！,Room ID set!,cp932
+アリーナマッチングに失敗。,Arena matching failed.,cp932
+アリーナマッチングをリトライします。,Retrying Arena matching...,cp932
+ひなビタ♪,Hinabita♪,cp932
+オリジナル,Original,cp932
+サイズ小,Small,cp932
+サイズ中,Medium,cp932
+ジャンル,Genre,cp932
+スタンプ,Stamp,cp932
+種類,Type,cp932
+キャラクター,Character,cp932
+ジャケット,Jacket,cp932
+サイズ大,Large,cp932
+サイズ,Size,cp932
+[f:12][sz:24][b:1]ランダム,[f:12][sz:24][b:1]Random,cp932
+[f:12][sz:24][b:1]お気に入り,[f:12][sz:24][b:1]Favorites,cp932
+通算プレー数,Total Plays,cp932
+クリアメダル,Clear Medals,cp932
+スコアグレード,Score Grades,cp932
+GRADE A を 5個 獲得,Earn 5 A grades,cp932
+GRADE A を 10個 獲得,Earn 10 A grades,cp932
+GRADE A を 30個 獲得,Earn 30 A grades,cp932
+GRADE A を 50個 獲得,Earn 50 A grades,cp932
+GRADE A を 100個 獲得,Earn 100 A grades,cp932
+GRADE A を 200個 獲得,Earn 200 A grades,cp932
+GRADE A を 300個 獲得,Earn 300 A grades,cp932
+GRADE A を 400個 獲得,Earn 400 A grades,cp932
+GRADE A を 500個 獲得,Earn 500 A grades,cp932
+GRADE A を 600個 獲得,Earn 600 A grades,cp932
+GRADE A を 700個 獲得,Earn 700 A grades,cp932
+GRADE A を 800個 獲得,Earn 800 A grades,cp932
+GRADE A を 900個 獲得,Earn 900 A grades,cp932
+GRADE A を 1000個 獲得,Earn 1000 A grades,cp932
+GRADE AA を 5個 獲得,Earn 5 AA grades,cp932
+GRADE AA を 10個 獲得,Earn 10 AA grades,cp932
+GRADE AA を 30個 獲得,Earn 30 AA grades,cp932
+GRADE AA を 50個 獲得,Earn 50 AA grades,cp932
+GRADE AA を 100個 獲得,Earn 100 AA grades,cp932
+GRADE AA を 200個 獲得,Earn 200 AA grades,cp932
+GRADE AA を 300個 獲得,Earn 300 AA grades,cp932
+GRADE AA を 400個 獲得,Earn 400 AA grades,cp932
+GRADE AA を 500個 獲得,Earn 500 AA grades,cp932
+GRADE AA を 600個 獲得,Earn 600 AA grades,cp932
+GRADE AA を 700個 獲得,Earn 700 AA grades,cp932
+GRADE AA を 800個 獲得,Earn 800 AA grades,cp932
+GRADE AA を 900個 獲得,Earn 900 AA grades,cp932
+GRADE AA を 1000個 獲得,Earn 1000 AA grades,cp932
+GRADE AAA を 初めて獲得,Earn your first AAA,cp932
+GRADE AAA を 5個 獲得,Earn 5 AAA grades,cp932
+GRADE AAA を 10個 獲得,Earn 10 AAA grades,cp932
+GRADE AAA を 30個 獲得,Earn 30 AAA grades,cp932
+GRADE AAA を 50個 獲得,Earn 50 AAA grades,cp932
+GRADE AAA を 100個 獲得,Earn 100 AAA grades,cp932
+GRADE AAA を 200個 獲得,Earn 200 AAA grades,cp932
+GRADE AAA を 300個 獲得,Earn 300 AAA grades,cp932
+GRADE AAA を 400個 獲得,Earn 400 AAA grades,cp932
+GRADE AAA を 500個 獲得,Earn 500 AAA grades,cp932
+GRADE AAA を 600個 獲得,Earn 600 AAA grades,cp932
+GRADE AAA を 700個 獲得,Earn 700 AAA grades,cp932
+GRADE AAA を 800個 獲得,Earn 800 AAA grades,cp932
+GRADE AAA を 900個 獲得,Earn 900 AAA grades,cp932
+GRADE AAA を 1000個 獲得,Earn 1000 AAA grades,cp932
+GRADE AAA+ を 初めて獲得,Earn your first AAA+,cp932
+GRADE AAA+ を 5個 獲得,Earn 5 AAA+ grades,cp932
+GRADE AAA+ を 10個 獲得,Earn 10 AAA+ grades,cp932
+GRADE AAA+ を 30個 獲得,Earn 30 AAA+ grades,cp932
+GRADE AAA+ を 50個 獲得,Earn 50 AAA+ grades,cp932
+GRADE AAA+ を 100個 獲得,Earn 100 AAA+ grades,cp932
+GRADE AAA+ を 200個 獲得,Earn 200 AAA+ grades,cp932
+GRADE AAA+ を 300個 獲得,Earn 300 AAA+ grades,cp932
+GRADE AAA+ を 400個 獲得,Earn 400 AAA+ grades,cp932
+GRADE AAA+ を 500個 獲得,Earn 500 AAA+ grades,cp932
+GRADE AAA+ を 600個 獲得,Earn 600 AAA+ grades,cp932
+GRADE AAA+ を 700個 獲得,Earn 700 AAA+ grades,cp932
+GRADE AAA+ を 800個 獲得,Earn 800 AAA+ grades,cp932
+GRADE AAA+ を 900個 獲得,Earn 900 AAA+ grades,cp932
+GRADE AAA+ を 1000個 獲得,Earn 1000 AAA+ grades,cp932
+GRADE S を 初めて獲得,Earn your first S,cp932
+GRADE S を 5個 獲得,Earn 5 S grades,cp932
+GRADE S を 10個 獲得,Earn 10 S grades,cp932
+GRADE S を 30個 獲得,Earn 30 S grades,cp932
+GRADE S を 50個 獲得,Earn 50 S grades,cp932
+GRADE S を 100個 獲得,Earn 100 S grades,cp932
+GRADE S を 200個 獲得,Earn 200 S grades,cp932
+GRADE S を 300個 獲得,Earn 300 S grades,cp932
+GRADE S を 400個 獲得,Earn 400 S grades,cp932
+GRADE S を 500個 獲得,Earn 500 S grades,cp932
+GRADE S を 600個 獲得,Earn 600 S grades,cp932
+GRADE S を 700個 獲得,Earn 700 S grades,cp932
+GRADE S を 800個 獲得,Earn 800 S grades,cp932
+GRADE S を 900個 獲得,Earn 900 S grades,cp932
+GRADE S を 1000個 獲得,Earn 1000 S grades,cp932
+毎週プレー,Weekly,cp932
+プレー回数,Play Count,cp932
+日次プレー,Daily Play,cp932
+毎日プレー,Every Day,cp932
+クリアレベル,Clear Level,cp932
+その他マッチング,Other Matching,cp932
+オンラインマッチング,Online Matching,cp932
+ローカルマッチング,Local Matching,cp932
+アピールパーツ,Appeal Parts,cp932
+都道府県,Regions,cp932
+地域制覇,Conquest,cp932
+特定期間プレー,Timed Play,cp932
+楽曲コンテスト,Song Contests,cp932
+ドラマティッククリア,Dramatic Clear,cp932
+イベントミッション,Event Missions,cp932
+ボルテクイズ,VOLTEX Quiz,cp932
+%s%s達成進捗：%d％,%s%s Done: %d％,cp932
+[f:12][olc:000][ol:4][c:fff][sz:28]■プレー結果を表示,[f:12][olc:000][ol:4][c:fff][sz:28]■Show Results,cp932
+[f:12][olc:000][ol:4][c:fff][sz:28]■秒表示に切替,[f:12][olc:000][ol:4][c:fff][sz:28]■Show Seconds,cp932
+%s[c:fff][sz:26][b:1]獲得種類: %d/%d,%s[c:fff][sz:26][b:1]Types: %d/%d,cp932
+獲得したスタンプ： 残り{StampNum}個,Stamps collected: {StampNum} left,cp932
+期間,Term,cp932
+%s%d～%d 円,%s%d-%d yen,cp932
+%s%d 円,%s%dJPY,cp932
+ 【はい】 <-> 　いいえ　, 【Yes】 <-> 　No　,cp932
+ 　はい   <-> 　いいえ　, 　Yes   <-> 　No　,cp932
+印刷,Prnt,cp932
+ 　はい   <-> 【いいえ】, 　Yes   <-> 【No】,cp932
+ゲーム,Game,cp932
+生成,Gen.,cp932
+"[ds:2][dsc:44333333][f:12][sz:22][c:E0E0E0]PASELIの使用が[br:12][br:12][c:00DD33,009400][f:13][sx:140][sz:48] %6d[/f][sz:28][sx:120] %s[sx:100][f:12][sz:22][c:E0E0E0] を超えています。[br:12][br:12]これ以降、追加料金の発生するメニューを[br:12]お選びいただけません。[br:12][br:12]","[ds:2][dsc:44333333][f:12][sz:22][c:E0E0E0]PASELI spending exceeds[br:12][br:12][c:00DD33,009400][f:13][sx:140][sz:48] %6d[/f][sz:28][sx:120] %s[sx:100][f:12][sz:22][c:E0E0E0].[br:12][br:12]You can no longer select options[br:12]that cost extra.[br:12][br:12]",cp932
+"[ds:2][dsc:44333333][f:12][sz:22][c:E0E0E0]PASELIの使用が[br:12][br:12][c:00DD33,009400][f:13][sx:140][sz:48]%6d[/f][sz:28][sx:120] %s[sx:100][f:12][sz:22][c:E0E0E0] を超えています。[br:12][br:12]　　　　%sを継続しますか？[br:12][br:12]　　　[sz:24]アナログデバイスで選択。STARTで決定[br:12][br:12][f:13][sz:48]%s","[ds:2][dsc:44333333][f:12][sz:22][c:E0E0E0]PASELI spending exceeds [br:12][br:12][c:00DD33,009400][f:13][sx:140][sz:48]%6d[/f][sz:28][sx:120] %s[sx:100][f:12][sz:22][c:E0E0E0].[br:12][br:12]　　　　Continue %s?[br:12][br:12]　　　[sz:24]Turn a knob to select. Press START to confirm.[br:12][br:12][f:13][sz:48]%s",cp932
+[ds:2][dsc:44333333][f:12][sz:22][c:E0E0E0]PASELI確認中。,[ds:2][dsc:44333333][f:12][sz:22][c:E0E0E0]PASELI check,cp932
+[ds:2][dsc:44333333][f:12][sz:22][c:E0E0E0]PASELIを利用できません。[br:12]ただいまサーバーメンテナンス中です。[br:12][br:12][br:12]スタートボタンを押してください。,[ds:2][dsc:44333333][f:12][sz:22][c:E0E0E0]PASELI unavailable.[br:12]Server maintenance in progress.[br:12][br:12][br:12]Press START.,cp932
+[ds:2][dsc:44333333][f:12][sz:22][c:E0E0E0]PASELIを利用できません。[br:12][br:12][br:12]スタートボタンを押してください。,[ds:2][dsc:44333333][f:12][sz:22][c:E0E0E0]PASELI unavailable.[br:12][br:12][br:12]Press START.,cp932
+[ds:2][dsc:44333333][f:12][sz:22][c:E0E0E0][center:0]PASELIの残高が不足しています。[br:12][br:12][br:12][br:12][f:12][sz:22][c:E0E0E0][ol:0]　　使用 [f:13][sx:140][sz:48]  ------[/f][sz:28][sx:120] %s[sx:100][br:15][f:12][sz:22][c:E0E0E0][ol:0]　　残高 [f:13][sx:140][sz:48]  %6d[/f][sz:28][sx:120] %s[sx:100][br:32],[ds:2][dsc:44333333][f:12][sz:22][c:E0E0E0][center:0]Not enough PASELI.[br:12][br:12][br:12][br:12][f:12][sz:22][c:E0E0E0][ol:0]　　Paid [f:13][sx:140][sz:48]  ------[/f][sz:28][sx:120] %s[sx:100][br:15][f:12][sz:22][c:E0E0E0][ol:0]　　Balance [f:13][sx:140][sz:48]  %6d[/f][sz:28][sx:120] %s[sx:100][br:32],cp932
+[ds:2][dsc:44333333][f:12][sz:22][c:E0E0E0]PASELIの確認に失敗しました。[br:12][br:12][f:12][sz:22][c:E0E0E0][ol:0]　　使用 [f:13][sx:140][sz:48]  ------[/f][sz:28][sx:120] %s[sx:100][br:15][f:12][sz:22][c:E0E0E0][ol:0]　　残高 [f:13][sx:140][sz:48]  ------[/f][sz:28][sx:120] %s[sx:100][br:32],[ds:2][dsc:44333333][f:12][sz:22][c:E0E0E0]PASELI check failed.[br:12][br:12][f:12][sz:22][c:E0E0E0][ol:0]　　Paid [f:13][sx:140][sz:48]  ------[/f][sz:28][sx:120] %s[sx:100][br:15][f:12][sz:22][c:E0E0E0][ol:0]　　Balance [f:13][sx:140][sz:48]  ------[/f][sz:28][sx:120] %s[sx:100][br:32],cp932
+[ds:2][dsc:44333333][f:12][sz:22][c:E0E0E0]PASELIの確認に失敗しました。[br:12]現在サーバメンテナンス中です。[br:12][br:12][f:12][sz:22][c:E0E0E0][ol:0]　　使用 [f:13][sx:140][sz:48]  ------[/f][sz:28][sx:120] %s[sx:100][br:15][f:12][sz:22][c:E0E0E0][ol:0]　　残高 [f:13][sx:140][sz:48]  ------[/f][sz:28][sx:120] %s[sx:100][br:32],[ds:2][dsc:44333333][f:12][sz:22][c:E0E0E0]PASELI check failed.[br:12]Server maintenance in progress.[br:12][br:12][f:12][sz:22][c:E0E0E0][ol:0]　　Paid [f:13][sx:140][sz:48]  ------[/f][sz:28][sx:120] %s[sx:100][br:15][f:12][sz:22][c:E0E0E0][ol:0]　　Balance [f:13][sx:140][sz:48]  ------[/f][sz:28][sx:120] %s[sx:100][br:32],cp932
+[ds:2][dsc:44333333][f:12][sz:22][c:E0E0E0]　[br:12]暗証番号を入力してください。[br:12][br:12][f:13][sz:48]　　[[ %s %s %s %s ]　　[br:12]　,[ds:2][dsc:44333333][f:12][sz:22][c:E0E0E0]　[br:12]Enter your PIN.[br:12][br:12][f:13][sz:48]　　[[ %s %s %s %s ]　　[br:12]　,cp932
+[ds:2][dsc:44333333][f:12][sz:22][c:E0E0E0]PASELIの使用をキャンセルしました。[br:12][br:12]これ以降、追加料金の発生するメニューを[br:12]お選びいただけません。[br:12][br:12],[ds:2][dsc:44333333][f:12][sz:22][c:E0E0E0]PASELI payment canceled.[br:12][br:12]You can no longer select options[br:12]that cost extra.[br:12][br:12],cp932
+[ds:2][dsc:44333333][f:12][sz:22][c:E0E0E0]　[br:12]確認しました[br:12][br:12][f:13][sz:48]　　[[ * * * * ]　　[br:12]　,[ds:2][dsc:44333333][f:12][sz:22][c:E0E0E0]　[br:12]PIN verified[br:12][br:12][f:13][sz:48]　　[[ * * * * ]　　[br:12]　,cp932
+[ds:2][dsc:44333333][f:12][sz:22][c:E0E0E0]　[br:12]しばらくお待ちください[br:12][br:12][f:13][sz:48]　　[[ * * * * ]　　[br:12]　,[ds:2][dsc:44333333][f:12][sz:22][c:E0E0E0]　[br:12]Please wait...[br:12][br:12][f:13][sz:48]　　[[ * * * * ]　　[br:12]　,cp932
+[ds:2][dsc:44333333][f:12][sz:22][c:E0E0E0]　[br:12]暗証番号の確認に失敗しました[br:12][br:12][f:13][sz:48]　　[[ X X X X ]　　[br:12]　,[ds:2][dsc:44333333][f:12][sz:22][c:E0E0E0]　[br:12]PIN verification failed[br:12][br:12][f:13][sz:48]　　[[ X X X X ]　　[br:12]　,cp932
+[ds:2][dsc:44333333][f:12][sz:22][c:E0E0E0]暗証番号が違います！[br:12]もう一度入力してください[br:12][br:12][f:13][sz:48]　　[[ X X X X ]　　[br:12]　,[ds:2][dsc:44333333][f:12][sz:22][c:E0E0E0]Incorrect PIN![br:12]Please try again.[br:12][br:12][f:13][sz:48]　　[[ X X X X ]　　[br:12]　,cp932
+%4d/%02d/%02d %02d : %02dまで有効,Until %4d/%02d/%02d %02d:%02d,cp932
+%s%04d年%2d月%2d日,%s%04d/%2d/%2d,cp932
+ア行,A-O,cp932
+タ行,TaTo,cp932
+ナ行,NaNo,cp932
+カ行,KaKo,cp932
+サ行,SaSo,cp932
+ヤ行,YaYo,cp932
+ラ行,RaRo,cp932
+ハ行,HaHo,cp932
+マ行,MaMo,cp932
+ワ行,WaWo,cp932
+ミッション対象曲,Mission Songs,cp932
+ウィークリー課題曲,Weekly Challenges,cp932
+わ行,WaWo,cp932
+た行,TaTo,cp932
+な行,NaNo,cp932
+や行,YaYo,cp932
+ら行,RaRo,cp932
+は行,HaHo,cp932
+ま行,MaMo,cp932
+好敵手1,Rival 1,cp932
+EXスコア,EX Score,cp932
+CLOUD連動先,CLOUD Link,cp932
+スコア,Score,cp932
+同スキルレベル平均,Same Level Avg.,cp932
+同スキルレベル平均(EX-SCORE),Same Level Avg. (EX Score),cp932
+好敵手2,Rival 2,cp932
+好敵手3,Rival 3,cp932
+ラウンジデータの取得に失敗。,Could not load lounge data.,cp932
+[sz:13]EXTRACK CHALLENGE対象楽曲,[sz:13]EXTRACK CHALLENGE Songs,cp932
+[sz:13](あと%d時間)[/sz],[sz:13](%d hr left)[/sz],cp932
+[sz:13](残りわずか! )[/sz],[sz:13](Almost over!)[/sz],cp932
+[sz:12]ウィークリースコアアタック開催中! ,[sz:12]Weekly Score Attack is live! ,cp932
+かつ対象楽曲をすべて解禁すると挑戦できます,and unlock all required songs to qualify.,cp932
+いずれかの「Lv.11 或帝滅斗」コースをクリア、,"Clear any Lv.11 (Arutimetto) course,",cp932
+いずれかの「Lv.10 剛力羅」コースをクリア、,"Clear any Lv.10 (Gorilla) course,",cp932
+[sz:26][c:ffffff]こちらのイベントでよろしいですか？,[sz:26][c:ffffff]Select this event?,cp932
+"[c:fff][ol:1][olc:444][sz:22][c:cc0]印刷エラーが発生しました。お店の方をお呼びください。[/c]
+ 
+エラーの詳細：
+[posx:16][c:f80][sz:18]%s[/c][/sz]
+ 
+[posx:0]エラーが復旧されると自動的に印刷が再開されます。
+復旧が不可能な場合はサービスボタンを押してください。
+印刷をスキップしてゲームを続行させることができます。","[c:fff][ol:1][olc:444][sz:22][c:cc0]Printer error. Please call an attendant.[/c]
+ 
+Error details:
+[posx:16][c:f80][sz:18]%s[/c][/sz]
+ 
+[posx:0]Printing will resume automatically when the error is resolved.
+If the error persists, press the SERVICE button
+to skip printing and continue the game.",cp932
+[ol:6][olc:444][ds:4][dsc:DD000000][sz:38][c:99FF00:00A8FF][center:]カードを生成しています[br:50]しばらくお待ち下さい,[ol:6][olc:444][ds:4][dsc:DD000000][sz:38][c:99FF00:00A8FF][center:]Generating card...[br:50]Please wait.,cp932
+%2d月%2d日 ～ %2d月%2d日,%2d/%2d - %2d/%2d,cp932
+VーRAN,V-RAN,cp932
+e-amusement passを確認できません。,Cannot verify e-amusement pass.,cp932
+暗証番号の登録に失敗しました。,PIN registration failed.,cp932
+この暗証番号は登録できません。,This PIN cannot be registered.,cp932
+[f:12][sz:28]以下の楽曲を解禁すると購入できます[br:26][sz:22],[f:12][sz:28]Unlock these songs to buy this.[br:26][sz:22],cp932
+[f:12][sz:16][c:000000]AP交換期間 : %04d.%02d.%02d ～ %04d.%02d.%02d,[f:12][sz:16][c:000000]AP exchange: %04d.%02d.%02d - %04d.%02d.%02d,cp932
+[f:12][sz:16][c:000000]AP交換期間 : %04d.%02d.%02d ～ %02d.%02d,[f:12][sz:16][c:000000]AP exchange: %04d.%02d.%02d - %02d.%02d,cp932
+[f:12][sz:20][c:FFFFFF]機能の拡張ができます,[f:12][sz:20][c:FFFFFF]Add features,cp932
+[f:12][sz:20][c:FFFFFF]楽曲の解禁ができます,[f:12][sz:20][c:FFFFFF]Unlock songs,cp932
+[f:12][sz:20][c:FFFFFF]AUTOMATION PARADISEの対象楽曲として使用することができます,[f:12][sz:20][c:FFFFFF]Available as a song in AUTOMATION PARADISE,cp932
+[f:12][sz:20][c:FFFFFF]アピールカードとして使用できます,[f:12][sz:20][c:FFFFFF]Use as an Appeal Card,cp932
+[f:12][sz:20][c:FFFFFF]ネメシスクルーとして使用できます,[f:12][sz:20][c:FFFFFF]Use as a NEMSYS Crew member,cp932
+[f:12][sz:24][ol:4][olc:000000][c:fff000]解禁条件未達成　[c:ffffff]STARTボタンで詳細表示,[f:12][sz:24][ol:4][olc:000000][c:fff000]Still locked [c:ffffff]Press START for info,cp932
+[f:12][sz:20][c:FFFFFF]MIX SLOT 拡張 (+1),[f:12][sz:20][c:FFFFFF]MIX SLOT +1,cp932
+>>>                           <<<<<< - 設定してください,>>>                           <<<<<< - Please set,cp932
+%6.1f%%  オンラインアップデート準備中,%6.1f%%  Preparing online update,cp932
+%6.1f%%  オンラインアップデートの準備が整いました。再起動して下さい。,%6.1f%%  Online update ready. Please restart.,cp932
+ <<-- UPDATE SETTINGSを実行してください。, <<-- Run UPDATE SETTINGS.,cp932
+>>>                           <<<<<< - 確認してください,>>>                           <<<<<< - Please check,cp932
+未設定,Unset,cp932
+"e-amusementの設定を変更しました
+電源を再投入してください","e-amusement settings changed.
+Power off and on again.",cp932
+未取得,N/A,cp932
+ジェネシスカードの情報を取得できませんでした。,Could not retrieve Genesis Card data.,cp932
+暗証番号が違います。,Incorrect PIN.,cp932
+カード情報読み取り中...,Reading card...,cp932
+"再印刷したいジェネシスカードを排出した
+e-amusement passを読み取り部分にあててください。","Tap the e-amusement pass used to obtain
+the Genesis Card you want to reprint.",cp932
+"暗証番号を入力してください
+＊","Enter your PIN
+＊",cp932
+暗証番号を入力してください,Enter your PIN,cp932
+通信中...,Wait...,cp932
+通信中..,Wait..,cp932
+プレーヤー情報を取得できませんでした。,Could not retrieve player data.,cp932
+"暗証番号を入力してください
+＊＊＊","Enter your PIN
+＊＊＊",cp932
+"暗証番号を入力してください
+＊＊","Enter your PIN
+＊＊",cp932
+通信中.,Wait.,cp932
+"暗証番号を入力してください
+＊＊＊＊","Enter your PIN
+＊＊＊＊",cp932
+テストカード,Test Card,cp932
+"※ジャケット、楽曲名、アーティスト名、レベルはプリントされません
+","Jacket art, song title, artist and level will not be printed.
+",cp932
+"印刷履歴(e-amusement pass未使用)
+%d 回前%s
+%04d/%02d/%02d %02d:%02d:%02d
+再印刷可能回数 %d 回
+%s","Print log (no e-amusement pass)
+%d prints ago%s
+%04d/%02d/%02d %02d:%02d:%02d
+Reprints: %d
+%s",cp932
+"印刷履歴(e-amusement pass使用)
+%d 回前%s
+%04d/%02d/%02d %02d:%02d:%02d
+再印刷可能回数 %d 回
+%s","Print log (e-amusement pass)
+%d prints ago%s
+%04d/%02d/%02d %02d:%02d:%02d
+Reprints: %d
+%s",cp932
+(トータルメモリアル),(Total Memorial),cp932
+(トラックメモリアル),(Track Memorial),cp932
+"※一部ジャケットはプリントされません
+","Some jacket art will not be printed.
+",cp932
+"※アピールカードはプリントされません
+","The Appeal Card will not be printed.
+",cp932
+"※一部ジャケット、楽曲名、アーティスト名、レベルはプリントされません
+","Some jacket art, titles, artists and levels may not print.
+",cp932
+"※ジャケットはプリントされません
+","Jacket art will not be printed.
+",cp932
+(認定証),(Cert.),cp932
+正しく名前を入れてください,Enter a valid name.,cp932
+スペース,Space,cp932
+記号,Sym.,cp932
+一文字消去,Backspace,cp932
+英数字,ABC123,cp932
+キャンペーン当選確認,Campaign Results,cp932
+カード情報読み取り中,Reading card,cp932
+"抽選中: %d件, 当選済: %d件, 交換済: %d件, 無効: %d件
+
+当選したe-amusement passを読み取り部分にあててください","Pending: %d, Won: %d, Claimed: %d, Invalid: %d
+
+Tap the winning e-amusement pass on the reader.",cp932
+既に景品を交換済みです,Prize already claimed,cp932
+当選しています,Winner,cp932
+当選していません,Not a winner,cp932
+受け取り期限を過ぎています,Claim period expired,cp932
+確認しています,Checking...,cp932
+<color=FF0000FF>当選を確定しました。景品をお渡ししてください。</color>,<color=FF0000FF>Win confirmed. Please hand over the prize.</color>,cp932
+"このe-amusement passのカードナンバー(ユーザーコード)
+
+%.4s %.4s %.4s %.4s
+
+このe-amusement passは%s。","e-amusement pass card number (user code)
+
+%.4s %.4s %.4s %.4s
+
+Pass status: %s",cp932
+<color=FF0000FF>通信に失敗しました。もう一度やり直してください。</color>,<color=FF0000FF>Connection failed. Please try again.</color>,cp932
+キャンペーン在庫状況,Campaign Prize Stock,cp932
+在庫状況の変更を保存しました,Stock changes saved.,cp932
+在庫状況の変更を保存します。よろしいですか？,Save stock changes?,cp932
+  無効  ,Invalid,cp932
+在庫状況の変更を保存せずに終了します。よろしいですか？ ,Exit without saving stock changes? ,cp932
+在庫状況を更新できませんでした。,Could not update stock.,cp932
+在庫状況の変更を保存しませんでした,Stock changes not saved.,cp932
+在庫(内 当選分)　<color=%s>%d ( %d)</color>,Stock (won) <color=%s>%d ( %d)</color>,cp932
+在庫状況,Stock,cp932
+※実際の在庫状況をご確認の上、在庫の個数を変更してください。,Check the actual stock before changing the quantity.,cp932
+初期化しています...,Resetting...,cp932
+初期化しますか？,Reset settings?,cp932
+"設定を初期化しました。
+筺体を再起動してください。
+
+再起動後、テストモードで各設定を
+確認してから運用してください。
+
+※筺体を再起動するには、まず電源を切り、
+  10秒たってから電源を入れてください。
+","Settings reset.
+Please restart the cabinet.
+
+After restarting, check each setting
+in Test Mode before use.
+
+To restart, turn the power off,
+  wait 10 seconds, then turn it back on.
+",cp932
+本当に初期化しますか？,Really reset?,cp932
+"以下の項目を出荷時状態に初期化します。
+
+%s%s%s
+初期化する前に、各項目の現在設定を
+確認しておいてください。
+
+%s%s
+","Reset these to factory defaults:
+
+%s%s%s
+Check all current settings
+before resetting.
+
+%s%s
+",cp932
+パスワードを変更しました,Password changed,cp932
+新しいパスワード,New password,cp932
+"PASELIを利用できません
+ただいまサーバーメンテナンス中です","PASELI unavailable
+Server maintenance in progress",cp932
+パスワードが違います,Incorrect password,cp932
+パスワードを変更しません,Keep current password,cp932
+パスワードの確認入力が正しくありません,Passwords do not match,cp932
+古いパスワード,Old password,cp932
+パスワードを変更します,Change password,cp932
+パスワードの変更に失敗した可能性があります,Password change may have failed,cp932
+PASELIを利用できません,PASELI unavailable,cp932
+PASELIの情報を取得できませんでした,Could not load PASELI info,cp932
+確認しました,Verified,cp932
+パスワードを入力してください,Enter your password,cp932
+"只今集計中のため情報を取得できません
+しばらくたってから再度実行してください","Data is being compiled.
+Please try again later.",cp932
+未集計です,Pending,cp932
+集計期間,Period,cp932
+集計日時,As of,cp932
+FREE PLAYがONです,FREE PLAY is ON,cp932
+暗証番号が違います,Incorrect PIN,cp932
+e-amusement passを読み取り部分にあててください,Tap your e-amusement pass on the reader.,cp932
+"集計日時
+%s
+残高 %d %s","As of
+%s
+Bal: %d %s",cp932
+"只今、PASELIの情報を取得できません
+しばらくたってから再度試してください","PASELI information is currently unavailable.
+Please try again later.",cp932
+ERROR:2次元コードの生成に失敗しました,ERROR: Could not generate QR code.,cp932
+e-amusement passを読み取り部分にあてるか、画面の2次元コードを読み取ってください,Tap your e-amusement pass on the reader or scan the QR code on screen.,cp932
+ERROR:2次元コードでの認証に失敗、もしくはタイムアウトしました。,ERROR: QR code verification failed or timed out.,cp932
+2次元コードを準備中...,Preparing QR code...,cp932
+>>>     <<<<<< - 確認してください,>>>     <<<<<< - Please check,cp932
+アピールカードボーナス,Appeal Card Bonus,cp932
+スペシャル楽曲ボーナス,Special Song Bonus,cp932
+ステージボーナス,Stage Bonus,cp932
+シャイニンググレード,Shining Grade,cp932
+プレミアムブラスターマッチング x 2,Premium Blaster Matching x 2,cp932
+プレミアムブラスターマッチング x 1,Premium Blaster Matching x 1,cp932
+ブラスターマッチング x 3,Blaster Matching x 3,cp932
+ブラスターマッチング x 2,Blaster Matching x 2,cp932
+シャイニングコンプリート,Shining Complete,cp932
+KACファイナリストマッチング ,KAC Finalist Matching ,cp932
+KACチャンピオンマッチング,KAC Champion Matching,cp932
+プレミアムブラスターマッチング x 3,Premium Blaster Matching x 3,cp932
+クリエイターマッチング x 3,Creator Matching x 3,cp932
+クリエイターマッチング x 2,Creator Matching x 2,cp932
+クリエイターマッチング x 1,Creator Matching x 1,cp932
+ブラスターマッチング x 1,Blaster Matching x 1,cp932
+ブラスターステージボーナス,Blaster Stage Bonus,cp932
+ドラマティックゲージ,Dramatic Gauge,cp932
+アリーナバトルボーナス,Arena Battle Bonus,cp932
+メガミックスバトルボーナス,Megamix Battle Bonus,cp932
+パラダイススタートボーナス,Paradise Start Bonus,cp932
+[c:1bb367]PASELIボーナス[/c],[c:1bb367]PASELI Bonus[/c],cp932
+VOLTENIZERファイナリストマッチング ,VOLTENIZER Finalist Matching ,cp932
+THE VOLTENIZERマッチング,THE VOLTENIZER Matching,cp932
+シングルバトルボーナス,Single Battle Bonus,cp932
+[sz:34][c:ffffff]次回プレーから[br:2]選択できます,[sz:34][c:ffffff]From[br:2]next play,utf-16le
+[sz:34][c:ffffff]フリープレーでは[br:2]選択できません,[sz:34][c:ffffff]Not in[br:2]Free Play,utf-16le
+[sz:28][c:ffffff]PASELIプレーでのみ[br:2]選択できます,[sz:28][c:ffffff]Only with[br:2]PASELI,utf-16le
+[c:ffffff]MIXプレーで対戦(仮)を遊びたい人はこちら,[c:ffffff]MIX Battle (temp.),utf-16le
+[c:ffffff]BLASTER GATEやEXTRACKをすぐに遊びたい人はこちら,[c:ffffff]Go to BLASTER GATE or EXTRACK,utf-16le
+[c:ffffff]課題コースに挑戦して実力を測りたい人はこちら,[c:ffffff]Test your skill level,utf-16le
+[c:ffffff]10分間じっくり練習したい人はこちら,[c:ffffff]Practice: 10 min,utf-16le
+[c:ffffff]好きな曲を選んで遊びたい人はこちら,[c:ffffff]Play your picks,utf-16le
+[c:ffffff]同じ店舗のプレーヤーと一緒に遊びたい人はこちら,[c:ffffff]Play at the same arcade,utf-16le
+[c:ffffff]好きな曲でMIXプレーを遊びたい人はこちら,[c:ffffff]MIX your favorites,utf-16le
+[sz:20][c:ffffff][ol:5][olc:000000]全国のプレーヤーと「シングルランクバトル」を[br:8]1試合プレーすることができます。,[sz:20][c:ffffff][ol:5][olc:000000]1 Single Rank Battle[br:8]Nationwide,utf-16le
+[sz:20][c:ffffff][ol:5][olc:000000]全国のプレーヤーと「シングルアルティメットバトル」を[br:8]1試合プレーすることができます。,[sz:20][c:ffffff][ol:5][olc:000000]1 Single Ultimate Battle[br:8]Nationwide,utf-16le
+[sz:26][c:fff][ol:5][olc:000][center:] [br:130]対戦相手が見つかりませんでした[br:32]NORMAL MODEへ移行しますか？[br:160][c:ff6][sz:20]※NOを選ぶとCPUとのアリーナバトルになります,[sz:26][c:fff][ol:5][olc:000][center:] [br:130]No match.[br:32]Use NORMAL MODE?[br:160][c:ff6][sz:20]NO: Arena Battle vs. CPU,utf-16le
+[sz:26][c:fff][ol:5][olc:000][center:] [br:130]対戦相手が見つかりませんでした[br:32]NORMAL MODEへ移行しますか？[br:160][c:ff6][sz:20]※NOを選ぶとCPUとのメガミックスバトルになります,[sz:26][c:fff][ol:5][olc:000][center:] [br:130]No match.[br:32]Use NORMAL MODE?[br:160][c:ff6][sz:20]NO: Megamix Battle vs. CPU,utf-16le
+[sz:26][c:fff][ol:5][olc:000][center:] [br:130]対戦相手が見つかりませんでした[br:32]NORMAL MODEへ移行しますか？[br:160][c:ff6][sz:20]※NOを選ぶとCPUとのシングルバトルになります,[sz:26][c:fff][ol:5][olc:000][center:] [br:130]No match.[br:32]Use NORMAL MODE?[br:160][c:ff6][sz:20]NO: Single Battle vs. CPU,utf-16le
+[sz:20][c:ffffff][ol:5][olc:000000]同じ店舗のプレーヤーと自分の選択した難易度で[br:8]「メガミックスバトル」を1試合プレーすることができます。,[sz:20][c:ffffff][ol:5][olc:000000]1 local Megamix Battle[br:8]Choose your difficulty,utf-16le
+[sz:20][c:ffffff][ol:5][olc:000000]全国のプレーヤーと自分の選択した難易度で[br:8]「メガミックスバトル」を1試合プレーすることができます。,[sz:20][c:ffffff][ol:5][olc:000000]1 online Megamix Battle[br:8]Choose your difficulty,utf-16le
+[sz:20][c:ffffff][ol:5][olc:000000]全国のプレーヤーとそれぞれが各曲選曲した難易度で[br:8]「メガミックスバトル」を1試合プレーすることができます。,[sz:20][c:ffffff][ol:5][olc:000000]1 online Megamix Battle[br:8]Pick difficulty per song,utf-16le
+[sz:20][c:ffffff][ol:5][olc:000000]同じ店舗のプレーヤーと「アリーナバトル」を[br:8]1試合プレーすることができます。,[sz:20][c:ffffff][ol:5][olc:000000]1 Arena Battle[br:8]At this arcade,utf-16le
+[sz:20][c:ffffff][ol:5][olc:000000]全国のプレーヤーと「アリーナバトル」を[br:8]1試合プレーすることができます。,[sz:20][c:ffffff][ol:5][olc:000000]1 Arena Battle[br:8]Nationwide,utf-16le
+[sz:20][c:ffffff][ol:5][olc:000000]全国のプレーヤーと「アリーナランクバトル」を[br:8]1試合プレーすることができます。,[sz:20][c:ffffff][ol:5][olc:000000]1 Arena Rank Battle[br:8]Nationwide,utf-16le
+[sz:20][c:ffffff][ol:5][olc:000000]全国のプレーヤーと「アリーナアルティメットバトル」を[br:8]1試合プレーすることができます。,[sz:20][c:ffffff][ol:5][olc:000000]1 Arena Ultimate Battle[br:8]Nationwide,utf-16le
+[sz:20][c:ffffff][ol:5][olc:000000]全国のプレーヤーと「シングルバトル」を[br:8]1試合プレーすることができます。,[sz:20][c:ffffff][ol:5][olc:000000]1 Single Battle[br:8]Nationwide,utf-16le
+[sz:20][c:ffffff][ol:5][olc:000000]MIXプレーが楽しめます。[br:8]必ず2曲遊べます(最大3曲)。,[sz:20][c:ffffff][ol:5][olc:000000]MIX Play[br:8]2 to 3 songs,utf-16le
+アピールパーツをゲットできます,Appeal Parts!,utf-16le
+TAMA猫アドベンチャーの行き先を選択できます,Pick a TamaNeko route,utf-16le
+[sz:26]PASELI %d 円 で生成を開始します,[sz:26]Use PASELI: %d yen,utf-16le
+[sz:26]%d CREDIT(S) で生成を開始します,[sz:26]Generate: %d CREDIT(S),utf-16le
+[sz:26]ヴァルジェネチケット %d 枚で生成を開始します,[sz:26]Use %d Valkyrie Tickets,utf-16le
+[center:][sz:26]ヴァルジェネチケット %d 枚で生成を開始します[br:16][sz:20][c:ff6]※ヴァルジェネチケット使用分については[br:4]各種キャンペーンやイベントの対象外となります,[center:][sz:26]Use %d tickets[br:16][sz:20][c:ff6]Not valid for campaigns[br:4]or events.,utf-16le
+[sz:22][c:ffffff]ヴァルジェネチケットの消費に失敗しました,[sz:22][c:ffffff]Ticket use failed,utf-16le
+[sz:26]現在選択できません,[sz:26]Not now,utf-16le
+カテゴリ,Cat.,utf-16le
+カテゴリ,Category,cp932
+[sz:18][c:ffffff]フリープレーでは[br:2]選択できません,[sz:18][c:ffffff]Not in[br:2]Free Play,utf-16le
+お気に入り,Favs,utf-16le
+お気に入り,Favorites,cp932
+[sz:22][c:ffffff]%d人のネメシスクルーをゲットしました！,[sz:22][c:ffffff]New NEMSYS Crew: %d,utf-16le
+[sz:22]%dつの新しい楽曲がインプットされました,[sz:22]Songs unlocked: %d,utf-16le
+[sz:22][c:000]ステッカーを置ける領域が不足しています,[sz:22][c:000]Sticker won't fit,utf-16le
+[sz:22][c:ffffff][center:]相手を待っています[br:15]しばらくお待ちください,[sz:22][c:ffffff][center:]Matching...[br:15]Wait...,utf-16le
+[sz:22][c:ffffff]アピールスタンプをゲットしました！,[sz:22][c:ffffff]New Appeal Stamp!,utf-16le
+[sz:22][c:ffffff]タッチパネル壁紙をゲットしました！,[sz:22][c:ffffff]New wallpaper!,utf-16le
+[sz:22][c:ffffff]カスタマイズBGMをゲットしました！,[sz:22][c:ffffff]New custom BGM!,utf-16le
+[sz:22][c:ffffff]ネメシスデザインをゲットしました！,[sz:22][c:ffffff]New NEMSYS skin!,utf-16le
+[sz:22][c:ffffff]システム背景をゲットしました！,[sz:22][c:ffffff]New background!,utf-16le
+[sz:28][c:FFFFFF]APが不足しています,[sz:28][c:FFFFFF]AP too low,utf-16le
+[sz:28][c:ffffff]%dAPを消費して獲得します,[sz:28][c:ffffff]Spend %d AP,utf-16le
+[sz:22][c:ffffff]%d枚のアピールカードをゲットしました！,[sz:22][c:ffffff]Appeal Cards: %d,utf-16le
+[sz:22][c:ffffff]ネメシスクルーの新しいスタイルをゲットしました！,[sz:22][c:ffffff]New NEMSYS Crew style!,utf-16le
+[sz:22][c:ffffff]アピール称号をゲットしました！,[sz:22][c:ffffff]New title!,utf-16le
+[sz:22][c:ffffff]アピールパーツをゲットしました！,[sz:22][c:ffffff]New Appeal Parts,utf-16le
+[sz:26][f:12]PACKETを %d 消費して生成を開始します。,[sz:26][f:12]Generate for %d PACKET,utf-16le
+[sz:22][c:ffffff]サブクルーをゲットしました！,[sz:22][c:ffffff]New Sub Crew!,utf-16le
+この楽曲をインプットしますか？,Unlock song?,utf-16le
+さっそくプレーしまショウ♪,Play now♪,utf-16le
+この楽曲で決定しますか？,Play song?,utf-16le
+保存したMIX楽曲で[br:]遊びたい場合はこちら！,Play a saved[br:]MIX song!,utf-16le
+MIX楽曲のプレー履歴[br:]から遊びたい場合は[br:]こちら！,Pick from[br:]MIX play[br:]history,utf-16le
+MIX楽曲のIDを入力して[br:]遊びたい場合はこちら！,Enter MIX ID[br:]to play!,utf-16le
+お手軽にMIX楽曲で[br:]遊びたい場合はこちら！,Play a quick[br:]MIX song!,utf-16le
+ひなビタ♪/バンめし♪,Hina/Ban,utf-16le
+ボカロ,VOC,utf-16le
+シングルバトルでは選択できません。,Not in Single,utf-16le
+EXスコア率順,EX Rate,utf-16le
+クリアマーク順,Clear,utf-16le
+スコアグレード順,Grade,utf-16le
+[sz:22][c:FFFFFF]このスキルプレートに変更しますか？,[sz:22][c:FFFFFF]Use Skill Plate?,utf-16le
+[sz:22]新しい楽曲がインプットできるようになりました,[sz:22]New song to unlock!,utf-16le
+[sz:18][c:3b3b3b]テンキー [[0] でいいね！を送れます,[sz:18][c:3b3b3b]Press [[0] to Like,utf-16le
+次の連動用IDと、入力した暗証番号を使ってUSTA版SOUND VOLTEXとの連動設定ができます,Link to SDVX USTA with this ID and your PIN.,utf-16le
+連動用ID,ID,utf-16le
+※この連動用IDは24時間経過するか、新規に連動用IDを発行した場合には無効となります,ID expires in 24h or when replaced.,utf-16le
+彩虹の銀幕篇までのすべてのHEXA DIVERを[br:5]解禁(REFACTOR)することで解放されます[br:5](難易度は不問です),REFACTOR all HEXA DIVER[br:5]thru Rainbow Screen[br:5]any difficulty,utf-16le
+[sz:36]ACHIEVEMENTを達成しました,[sz:36]Goal achieved!,utf-16le
+[sz:28]PACKETをGETしました,[sz:28]Got PACKET!,utf-16le
+以上,+,utf-16le
+[f:0][sz:24][c:1d6a6e]新たなマップが出現したﾃﾞｳ！,[f:0][sz:24][c:1d6a6e]New map!,utf-16le
+[f:0][sz:24][c:1d6a6e]新たなエフェクトを発見したﾃﾞｳ！,[f:0][sz:24][c:1d6a6e]New effect!,utf-16le
+[f:0][sz:24][c:1d6a6e]アピールカードをゲットしたﾃﾞｳ！,[f:0][sz:24][c:1d6a6e]New Appeal Card!,utf-16le
+[f:0][sz:24][c:1d6a6e]アチーブメントを達成したﾃﾞｳ！,[f:0][sz:24][c:1d6a6e]Goal achieved!,utf-16le
+[f:0][sz:24][c:1d6a6e]アピール称号をゲットしたﾃﾞｳ！,[f:0][sz:24][c:1d6a6e]New title!,utf-16le
+[f:0][sz:24][c:1d6a6e]キャラクターをゲットしたﾃﾞｳ！(タッチパネルで選択できますﾃﾞｩ),[f:0][sz:24][c:1d6a6e]New character! Tap to select.,utf-16le
+[sz:28]BLOCKをGETしました,[sz:28]Got BLOCK!,utf-16le
+[sz:28]アピール称号「%s」をGETしました,[sz:28]New title: %s,utf-16le
+[sz:28]楽曲「%s」をGETしました,[sz:28]New song: %s,utf-16le
+[sz:28]アピールステッカー「%s」をGETしました,[sz:28]Appeal Sticker: %s,utf-16le
+[sz:24][c:ffffff][center:]次以降のTRACKにスキップできます。[br:24]※スキップしたTRACK分だけタイマーが加算され、[br:1]BLASTER ENERGY、VARIANT POWERが上昇します。,[sz:24][c:ffffff][center:]Skip ahead.[br:24]Each skip adds time and boosts[br:1]BLASTER ENERGY and VARIANT POWER.,utf-16le
+[sz:32][c:ffffff][center:]プレビュー表示するには、対象の難易度をCOMPLETEする必要があります。,[sz:32][c:ffffff][center:]Clear this difficulty to preview.,utf-16le
+[sz:32][c:ffffff][center:]この楽曲はプレビューする事が出来ません。,[sz:32][c:ffffff][center:]Preview unavailable.,utf-16le

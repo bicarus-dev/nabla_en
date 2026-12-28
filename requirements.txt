@@ -1,0 +1,3 @@
+Pillow==13.0.0
+ifstools==3.2
+pefile==2024.8.26

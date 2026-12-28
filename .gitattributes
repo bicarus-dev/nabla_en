@@ -1,0 +1,2 @@
+# embedded line breaks must match the original DLL bytes.
+strings/*.csv text eol=lf

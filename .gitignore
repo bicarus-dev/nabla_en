@@ -1,0 +1,11 @@
+*.png
+*.xml
+_cache/
+*.pyc
+*.ifs
+*.dll
+*.dll.bak
+*_ifs/
+.venv/
+__pycache__/
+build/

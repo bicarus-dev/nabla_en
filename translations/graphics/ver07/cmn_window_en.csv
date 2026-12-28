@@ -1,0 +1,4 @@
+filename,japanese,english,source_sha256
+text_card_remind.png,カードが生成されました！|お取り忘れにご注意ください,Your card is ready!|Remember to take it.,d32d6b1b253db7513cfc4739957644510a350b30b0c4557323a7fa2db5434b2b
+text_headphone_error.png,音声を出力することができません|ヘッドフォン端子で異常が発生しました,Audio output unavailable.|Headphone jack error.,1ad4ae3e7f68b18c9633f9fd8e5eeb6bab42d2882249244abb13f066f167ee6e
+text_headphone_in.png,ヘッドフォンが接続されました|テンキー [1] [7] で調節できます,Headphones connected.|[1] / [7]|Adjust volume,e53d167ffd8323917d4b0310224aaaf0641c1e9cd47cffde694644f75864c16d
