@@ -1,0 +1,36 @@
+name: Draft release
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    if: github.ref_type == 'branch'
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.15'
+
+      - name: Install dependencies
+        run: python -m pip install -r requirements-installer.txt
+
+      - name: Run tests
+        run: python -B -m unittest
+
+      - name: Build and verify installer
+        run: python -B build_installer.py
+
+      - name: Create draft release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}-${{ github.run_number }}
+        run: |
+          gh release create "$env:TAG" .\build\nabla_en.exe --draft --target "$env:GITHUB_SHA" --title "nabla_en $env:TAG" --notes ""
